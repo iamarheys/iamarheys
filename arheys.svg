@@ -2,7 +2,7 @@
   <rect width="1200" height="292" rx="22" fill="#12131b"/>
   <text x="78" y="174" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="96" letter-spacing="-5" fill="#fff5ea">arheys<tspan fill="#ff967e">.</tspan></text>
   <g transform="translate(937 146) rotate(12)">
-    <path d="M-24.69 -33.98 C-104.90 -91.19 104.90 -91.19 24.69 -33.98 C54.31 -127.95 119.15 71.59 39.94 12.98 C138.47 12.11 -31.27 135.44 0.00 42.00 C31.27 135.44 -138.47 12.11 -39.94 12.98 C-119.15 71.59 -54.31 -127.95 -24.69 -33.98 Z" fill="none" stroke="#ff967e" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M-25.27 -34.79 C-58.11 -114.05 58.11 -114.05 25.27 -34.79 C90.51 -90.51 126.42 20.02 40.90 13.29 C114.05 58.11 20.02 126.42 0.00 43.00 C-20.02 126.42 -114.05 58.11 -40.90 13.29 C-126.42 20.02 -90.51 -90.51 -25.27 -34.79 Z" fill="none" stroke="#ff967e" stroke-width="7" stroke-linejoin="round"/>
     <circle r="13" fill="#ff967e"/>
   </g>
 </svg>
