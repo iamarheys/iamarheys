@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/iamarheys/iamarheys/655d742eaa7bb5a6e7618c991f3ec938584fbadc/arheys.svg" width="100%" alt="arheys">
+  <img src="https://raw.githubusercontent.com/iamarheys/iamarheys/42d424655626d490715fa56658b9adf9efd06240/arheys.svg" width="100%" alt="arheys">
 </p>
 
 <p align="center">
